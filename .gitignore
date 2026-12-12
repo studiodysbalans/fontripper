@@ -1,0 +1,9 @@
+# Local font binaries — never commit actual font files (licensing)
+fonts/
+
+# Archives
+*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db

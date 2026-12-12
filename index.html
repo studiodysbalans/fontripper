@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>fontripper</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+  <!-- ═══ TOPBAR ═══ -->
+  <header class="topbar">
+    <a href="#/" class="logo">fontripper</a>
+    <div class="topbar-center" id="pair-tray">
+      <!-- pair selection chips injected by JS -->
+    </div>
+    <div class="topbar-right">
+      <nav class="topbar-nav">
+        <a href="#/pair" class="nav-link" id="nav-pair">pair</a>
+        <a href="#/history" class="nav-link" id="nav-history">history</a>
+        <a href="#/favs" class="nav-link" id="nav-favs">favs</a>
+      </nav>
+      <button class="btn-filter-toggle" id="filter-toggle" aria-label="Filtry">
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none">
+          <rect width="16" height="1.5" rx=".75" fill="currentColor"/>
+          <rect y="5.25" width="11" height="1.5" rx=".75" fill="currentColor"/>
+          <rect y="10.5" width="6" height="1.5" rx=".75" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══ LAYOUT ═══ -->
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-inner">
+
+        <div class="filter-group">
+          <input type="text" id="search" class="search-input" placeholder="search fonts…" autocomplete="off" spellcheck="false">
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-label">category</div>
+          <div class="pills" id="pills-category">
+            <button class="pill active" data-val="all">all</button>
+            <button class="pill" data-val="sans">sans</button>
+            <button class="pill" data-val="sans-serif">sans serif</button>
+            <button class="pill" data-val="serif">serif</button>
+            <button class="pill" data-val="slab">slab</button>
+            <button class="pill" data-val="display">display</button>
+            <button class="pill" data-val="handwritten">handwritten</button>
+            <button class="pill" data-val="grotesk">grotesk</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-label">style</div>
+          <div class="pills" id="pills-style">
+            <button class="pill active" data-val="all">all</button>
+            <button class="pill" data-val="informal">informal</button>
+            <button class="pill" data-val="modern">modern</button>
+            <button class="pill" data-val="corporate">corporate</button>
+            <button class="pill" data-val="classic">classic</button>
+            <button class="pill" data-val="elegant">elegant</button>
+            <button class="pill" data-val="futuristic">futuristic</button>
+            <button class="pill" data-val="clean">clean</button>
+            <button class="pill" data-val="dirty">dirty</button>
+            <button class="pill" data-val="serious">serious</button>
+            <button class="pill" data-val="posh">posh</button>
+            <button class="pill" data-val="abstract">abstract</button>
+            <button class="pill" data-val="bauhaus">bauhaus</button>
+            <button class="pill" data-val="asian">asian</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-label">source</div>
+          <div class="pills" id="pills-source">
+            <button class="pill active" data-val="all">all</button>
+            <button class="pill" data-val="google">google fonts</button>
+            <button class="pill" data-val="independent">independent</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-label">options</div>
+          <label class="toggle">
+            <input type="checkbox" id="toggle-variable">
+            <span class="toggle-track"><span class="toggle-thumb"></span></span>
+            <span class="toggle-text">variable only</span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" id="toggle-pre2010">
+            <span class="toggle-track"><span class="toggle-thumb"></span></span>
+            <span class="toggle-text">before 2010</span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" id="toggle-pl" checked>
+            <span class="toggle-track"><span class="toggle-thumb"></span></span>
+            <span class="toggle-text">PL chars</span>
+          </label>
+        </div>
+
+        <div class="filter-group other-src-group">
+          <button class="other-src-toggle" id="other-src-toggle">
+            <span>other sources</span>
+            <span class="other-src-arrow">▶</span>
+          </button>
+          <div class="other-src-list" id="other-src-list">
+            <a class="other-src-link" href="https://velvetyne.fr" target="_blank" rel="noopener">velvetyne</a>
+            <a class="other-src-link" href="https://www.fontshare.com" target="_blank" rel="noopener">fontshare</a>
+            <a class="other-src-link" href="https://collletttivo.it" target="_blank" rel="noopener">collletttivo</a>
+            <a class="other-src-link" href="https://open-foundry.com" target="_blank" rel="noopener">open foundry</a>
+            <a class="other-src-link" href="https://fontlibrary.org" target="_blank" rel="noopener">open font library</a>
+            <a class="other-src-link" href="https://www.theleagueofmoveabletype.com" target="_blank" rel="noopener">league of moveable type</a>
+            <a class="other-src-link" href="https://software.sil.org/fonts/" target="_blank" rel="noopener">SIL international</a>
+            <a class="other-src-link" href="https://indestructibletype.com" target="_blank" rel="noopener">indestructible type*</a>
+            <a class="other-src-link" href="https://www.omnibus-type.com" target="_blank" rel="noopener">omnibus-type</a>
+            <a class="other-src-link" href="https://www.tunera.xyz" target="_blank" rel="noopener">tunera</a>
+            <a class="other-src-link" href="https://osp.kitchen" target="_blank" rel="noopener">OSP</a>
+            <a class="other-src-link" href="https://www.fontsquirrel.com/fonts/list/license/ofl" target="_blank" rel="noopener">font squirrel — OFL</a>
+          </div>
+        </div>
+
+      </div>
+    </aside>
+
+    <!-- SIDEBAR OVERLAY (mobile) -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- MAIN -->
+    <div class="main-wrap">
+
+      <!-- BROWSE VIEW -->
+      <section class="view" id="view-browse">
+        <div class="preview-bar">
+          <input type="text" id="preview-text" class="preview-text-input"
+                 value="... ostatecznie przerodziły się w pełnoskalową, III Wojnę Światową" autocomplete="off" spellcheck="false">
+          <div class="size-row">
+            <input type="range" id="font-size" min="12" max="137" value="67">
+            <span id="size-val">67px</span>
+          </div>
+        </div>
+        <div class="grid-count" id="grid-count"></div>
+        <div class="font-grid" id="font-grid"></div>
+        <div class="pagination" id="pagination"></div>
+      </section>
+
+      <!-- PAIR VIEW -->
+      <section class="view" id="view-pair" hidden>
+        <div class="pair-view-inner" id="pair-view-inner"></div>
+      </section>
+
+      <!-- HISTORY VIEW -->
+      <section class="view" id="view-history" hidden>
+        <div class="history-inner" id="history-inner"></div>
+      </section>
+
+      <!-- FAVS VIEW -->
+      <section class="view" id="view-favs" hidden>
+        <div class="favs-inner" id="favs-inner"></div>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="fonts.db.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
