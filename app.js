@@ -124,10 +124,8 @@ function getFiltered() {
     if (f.style !== 'all' && !(font.style || []).includes(f.style)) return false;
 
     if (f.source !== 'all') {
-      // google, league, adobe, paratype → all distributed via Google Fonts catalog
-      const isGF = ['google', 'league', 'adobe', 'paratype'].includes(font.source);
-      if (f.source === 'google' && !isGF) return false;
-      if (f.source === 'independent' && isGF) return false;
+      if (f.source === 'google' && font.source !== 'google') return false;
+      if (f.source === 'independent' && font.source !== 'fontshare') return false;
     }
 
     if (f.search) {
@@ -187,8 +185,7 @@ function renderGrid() {
 function renderRow(font) {
   const inPair  = state.pairing.includes(font.slug);
   const isFav   = state.favs.includes(font.slug);
-  const srcLabel = { google: 'GF', league: 'LOTM', adobe: 'Adobe',
-                     paratype: 'PT', fontshare: 'FSH' }[font.source] || font.source;
+  const srcLabel = { google: 'GF', fontshare: 'FSH' }[font.source] || font.source;
 
   const badges = [
     font.variable ? `<span class="badge badge-var">variable</span>` : '',
