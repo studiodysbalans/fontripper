@@ -75,19 +75,44 @@ function loadCss(url) {
   return cssRequests.get(url);
 }
 
-// One stylesheet for the whole page of the list. If it fails, each font is tried on its own,
-// so one bad entry cannot take the others down.
+// The light preview holds only the characters of the name, so it gets its own family name.
+// Under the original name it would mix with the full font and leave gaps, e.g. in the pair view.
+const NAME_PREFIX = 'fr-name ';
+const nameFamily  = font => font.source === 'google' ? NAME_PREFIX + font.family : font.family;
+
+function loadNamesCss(url) {
+  if (!cssRequests.has(url)) {
+    cssRequests.set(url, fetch(url).then(res => {
+      if (!res.ok) throw new Error('Font CSS failed: ' + res.status);
+      return res.text();
+    }).then(css => {
+      const style = document.createElement('style');
+      style.textContent = css.replace(/font-family:\s*'/g, `font-family: '${NAME_PREFIX}`);
+      document.head.appendChild(style);
+    }).catch(err => {
+      cssRequests.delete(url);
+      throw err;
+    }));
+  }
+  return cssRequests.get(url);
+}
+
+// Fonts in one request share one set of characters, so small groups keep the files small.
+const NAMES_PER_REQUEST = 4;
+
+// If a group fails, each of its fonts is tried on its own, so one bad entry cannot take the others down.
 async function loadNames(fonts) {
   const todo   = fonts.filter(f => !loadedNames.has(f.slug));
   const google = todo.filter(f => f.source === 'google');
-  const single = f => loadCss(f.source === 'google' ? getNamesUrl([f]) : getFontPreviewUrl(f))
+  const single = f => (f.source === 'google' ? loadNamesCss(getNamesUrl([f])) : loadCss(getFontPreviewUrl(f)))
     .then(() => loadedNames.add(f.slug), () => {});
 
   const jobs = todo.filter(f => f.source !== 'google').map(single);
-  if (google.length) {
-    jobs.push(loadCss(getNamesUrl(google)).then(
-      () => google.forEach(f => loadedNames.add(f.slug)),
-      () => Promise.all(google.map(single))
+  for (let i = 0; i < google.length; i += NAMES_PER_REQUEST) {
+    const group = google.slice(i, i + NAMES_PER_REQUEST);
+    jobs.push(loadNamesCss(getNamesUrl(group)).then(
+      () => group.forEach(f => loadedNames.add(f.slug)),
+      () => Promise.all(group.map(single))
     ));
   }
   await Promise.all(jobs);
@@ -97,9 +122,9 @@ async function showRowFont(row, font) {
   const el = row.querySelector('.font-name');
   const weight = getBaseWeight(font);
   // Wait for the font file itself, so the name does not flash in a fallback font
-  try { await document.fonts.load(`${weight} 1em "${font.family}"`, font.family); } catch {}
+  try { await document.fonts.load(`${weight} 1em "${nameFamily(font)}"`, font.family); } catch {}
   el.style.fontWeight = weight;
-  el.style.fontFamily = `"${font.family}", serif`;
+  el.style.fontFamily = `"${nameFamily(font)}", serif`;
   el.classList.remove('loading');
 }
 
@@ -241,7 +266,7 @@ function renderVariants(font) {
     <div class="variant-item">
       <span class="variant-label">${weightNames[w] || w}</span>
       <span class="variant-sample"
-            style="font-family:'${font.family}', serif; font-weight:${w}">
+            style="font-family:'${nameFamily(font)}', serif; font-weight:${w}">
         ${font.family}
       </span>
     </div>`).join('');
@@ -758,9 +783,9 @@ function setupEvents() {
         const font = FONTS_DB.find(f => f.slug === slug);
         if (font) {
           // All weights, still only the characters of the name
-          loadCss(font.source === 'google' ? getNamesUrl([font], true) : getFontPreviewUrl(font)).catch(() => {});
+          (font.source === 'google' ? loadNamesCss(getNamesUrl([font], true)) : loadCss(getFontPreviewUrl(font))).catch(() => {});
           variantsEl.querySelectorAll('.variant-sample').forEach(s => {
-            s.style.fontFamily = `"${font.family}", serif`;
+            s.style.fontFamily = `"${nameFamily(font)}", serif`;
           });
         }
       }
