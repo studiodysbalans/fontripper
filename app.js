@@ -53,47 +53,53 @@ const storage = {
   saveFavs:   (v) => storage.set(STORAGE_FAVS, v)
 };
 
-/* ── Font CSS loader (lazy, via IntersectionObserver) ──────── */
-const loadedFonts = new Set();
-const fontObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (!entry.isIntersecting) return;
-    const row  = entry.target;
-    const slug = row.dataset.slug;
-    const family = row.dataset.family;
-    fontObserver.unobserve(row);
-    if (loadedFonts.has(slug)) {
-      applyFont(row, family);
-      return;
-    }
-    const font = FONTS_DB.find(f => f.slug === slug);
-    if (!font) return;
-    const url = getFontPreviewUrl(font);
-    if (!url) { applyFont(row, family); return; }
-    const link = document.createElement('link');
-    link.rel  = 'stylesheet';
-    link.href = url;
-    link.onload = () => {
-      loadedFonts.add(slug);
-      // Wait for the actual font file (woff2) — prevents FOUT
-      document.fonts.load(`400 1em "${family}"`).then(() => {
-        applyFont(row, family);
-      }).catch(() => {
-        applyFont(row, family);
-      });
-    };
-    link.onerror = () => {
-      // CDN failed — reveal row with system fallback at least
-      applyFont(row, family);
-    };
-    document.head.appendChild(link);
-  });
-}, { rootMargin: '200px 0px' });
+/* ── Font CSS loader ───────────────────────────────────────── */
+const loadedNames = new Set();   // slugs with the light, name-only preview
+const cssRequests = new Map();   // url → promise, so a stylesheet is requested once
 
-function applyFont(row, family) {
+function loadCss(url) {
+  if (!cssRequests.has(url)) {
+    cssRequests.set(url, new Promise((resolve, reject) => {
+      const link = document.createElement('link');
+      link.rel  = 'stylesheet';
+      link.href = url;
+      link.onload  = resolve;
+      link.onerror = () => {
+        link.remove();
+        cssRequests.delete(url);   // allow a retry, e.g. after going back online
+        reject(new Error('Font CSS failed: ' + url));
+      };
+      document.head.appendChild(link);
+    }));
+  }
+  return cssRequests.get(url);
+}
+
+// One stylesheet for the whole page of the list. If it fails, each font is tried on its own,
+// so one bad entry cannot take the others down.
+async function loadNames(fonts) {
+  const todo   = fonts.filter(f => !loadedNames.has(f.slug));
+  const google = todo.filter(f => f.source === 'google');
+  const single = f => loadCss(f.source === 'google' ? getNamesUrl([f]) : getFontPreviewUrl(f))
+    .then(() => loadedNames.add(f.slug), () => {});
+
+  const jobs = todo.filter(f => f.source !== 'google').map(single);
+  if (google.length) {
+    jobs.push(loadCss(getNamesUrl(google)).then(
+      () => google.forEach(f => loadedNames.add(f.slug)),
+      () => Promise.all(google.map(single))
+    ));
+  }
+  await Promise.all(jobs);
+}
+
+async function showRowFont(row, font) {
   const el = row.querySelector('.font-name');
-  if (!el) return;
-  el.style.fontFamily = `"${family}", serif`;
+  const weight = getBaseWeight(font);
+  // Wait for the font file itself, so the name does not flash in a fallback font
+  try { await document.fonts.load(`${weight} 1em "${font.family}"`, font.family); } catch {}
+  el.style.fontWeight = weight;
+  el.style.fontFamily = `"${font.family}", serif`;
   el.classList.remove('loading');
 }
 
@@ -170,13 +176,11 @@ function renderGrid() {
   grid.innerHTML = slice.map(font => renderRow(font)).join('');
   renderPagination(total, pages);
 
-  // Observe rows for lazy font loading
-  grid.querySelectorAll('.font-row').forEach(row => {
-    const el = row.querySelector('.font-name');
-    el.classList.add('loading');
-    el.style.fontSize = state.fontSize + 'px';
-    fontObserver.observe(row);
+  const rows = [...grid.querySelectorAll('.font-row')];
+  rows.forEach(row => {
+    row.querySelector('.font-name').style.fontSize = state.fontSize + 'px';
   });
+  loadNames(slice).then(() => rows.forEach((row, i) => showRowFont(row, slice[i])));
 
   // Variant rows (collapsed by default)
   grid.querySelectorAll('.font-variants').forEach(v => v.classList.remove('open'));
@@ -231,16 +235,7 @@ function renderVariants(font) {
     400: 'Regular', 500: 'Medium', 600: 'SemiBold',
     700: 'Bold', 800: 'ExtraBold', 900: 'Black'
   };
-  let weights;
-  if (font.variable) {
-    weights = [300, 400, 700];
-    if (font.axes && font.axes.includes('wght')) {
-      if (font.variantCount >= 7) weights = [100, 300, 400, 700, 900];
-    }
-  } else {
-    // infer from variantCount
-    weights = variantWeights(font.variantCount);
-  }
+  const weights = getFontWeights(font);
 
   const items = weights.map(w => `
     <div class="variant-item">
@@ -254,16 +249,6 @@ function renderVariants(font) {
   return `<div class="font-variants" data-slug="${font.slug}">
     <div class="variant-list">${items}</div>
   </div>`;
-}
-
-function variantWeights(count) {
-  const sets = {
-    1: [400], 2: [400, 700], 3: [300, 400, 700],
-    4: [300, 400, 600, 700], 5: [300, 400, 500, 600, 700],
-    6: [200, 300, 400, 500, 700, 900], 7: [200, 300, 400, 500, 600, 700, 800],
-    8: [100, 200, 300, 400, 500, 600, 700, 900]
-  };
-  return sets[Math.min(count, 8)] || sets[8];
 }
 
 /* ── Render: Pagination ────────────────────────────────────── */
@@ -335,13 +320,7 @@ function renderPairView() {
 
   // Load preview fonts if needed
   [fontH, fontT].filter(Boolean).forEach(font => {
-    if (loadedFonts.has(font.slug)) return;
-    const url = getFontPreviewUrl(font);
-    if (!url) return;
-    const link = document.createElement('link');
-    link.rel = 'stylesheet'; link.href = url;
-    link.onload = () => { loadedFonts.add(font.slug); updatePairCanvas(); };
-    document.head.appendChild(link);
+    loadCss(getFontPreviewUrl(font)).then(updatePairCanvas, () => {});
   });
 
   container.innerHTML = `
@@ -387,7 +366,7 @@ function renderPairView() {
       ${savedHTML}
     </div>`;
 
-  // Force canvas font update (fonts may already be in loadedFonts)
+  // Force canvas font update (fonts may already be loaded)
   updatePairCanvas();
 }
 
@@ -776,9 +755,10 @@ function setupEvents() {
       if (!isOpen) {
         variantsEl.classList.add('open');
         expandBtn.classList.add('open');
-        // Ensure font is loaded
         const font = FONTS_DB.find(f => f.slug === slug);
         if (font) {
+          // All weights, still only the characters of the name
+          loadCss(font.source === 'google' ? getNamesUrl([font], true) : getFontPreviewUrl(font)).catch(() => {});
           variantsEl.querySelectorAll('.variant-sample').forEach(s => {
             s.style.fontFamily = `"${font.family}", serif`;
           });
