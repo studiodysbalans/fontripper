@@ -1,0 +1,314 @@
+[
+ {
+  "slug": "sporting-grotesque",
+  "family": "Sporting Grotesque",
+  "kind": "display",
+  "repo": "velvetyne/Sporting-Grotesque",
+  "sha": "cf0a5a6350d61f9d299ca1c82f42f4c92dc2ff8c",
+  "file": "webfonts/Regular/Sporting_Grotesque-Regular_web.ttf",
+  "licence": "LICENSE.txt",
+  "author": "Lucas Le Bihan"
+ },
+ {
+  "slug": "trickster",
+  "family": "Trickster",
+  "kind": "display",
+  "repo": "velvetyne/Trickster",
+  "sha": "751b1fa5fd5293614d0eb4df4962ec195fa243ab",
+  "file": "webfonts/Trickster-Regular.woff2",
+  "licence": "LICENSE.txt"
+ },
+ {
+  "slug": "commune",
+  "family": "Commune",
+  "kind": "display",
+  "repo": "velvetyne/Commune-Nuit-Debout",
+  "sha": "260989f3fef5ff3189603b17280dc40ba8e1c097",
+  "file": "fonts/webfonts/NuitDebout/Commune-Nuit_Debout_web.ttf",
+  "licence": "LICENSE.txt"
+ },
+ {
+  "slug": "apfel-grotezk",
+  "family": "Apfel Grotezk",
+  "kind": "bezszeryfowy",
+  "repo": "collletttivo/apfel-grotezk",
+  "sha": "8b4c9f2682d274d7fae81d8eceef24f7f2fba4ea",
+  "file": "fonts/ApfelGrotezk-Regular.otf",
+  "licence": "LICENSE.txt"
+ },
+ {
+  "slug": "absans",
+  "family": "Absans",
+  "kind": "bezszeryfowy",
+  "repo": "collletttivo/absans",
+  "sha": "e1ba5d9a2359934df024b4ebef4c1be76e0db263",
+  "file": "fonts/Absans-Regular.otf",
+  "licence": "LICENSE.txt"
+ },
+ {
+  "slug": "aujournuit",
+  "family": "Aujournuit",
+  "kind": "display",
+  "repo": "collletttivo/aujournuit",
+  "sha": "8b8aed12b67454ea6ae37009ad719bf33617b80d",
+  "file": "fonts/Aujournuit-Regular.ttf",
+  "licence": "LICENSE.txt"
+ },
+ {
+  "slug": "ortica-linear",
+  "family": "Ortica Linear",
+  "kind": "display",
+  "repo": "collletttivo/ortica",
+  "sha": "27bf44d3ea5057b7abcd09a8922d43d0b37a4f06",
+  "file": "fonts/OrticaLinear-Regular.otf",
+  "licence": "LICENSE.txt"
+ },
+ {
+  "slug": "coconat",
+  "family": "Coconat",
+  "kind": "szeryfowy",
+  "repo": "collletttivo/coconat",
+  "sha": "75f0bf21470de362ebee2f173e99505b7a7e977b",
+  "file": "fonts/Coconat-Regular.otf",
+  "licence": "LICENSE.txt"
+ },
+ {
+  "slug": "sneaky-times",
+  "family": "Sneaky Times",
+  "kind": "szeryfowy",
+  "repo": "collletttivo/sneaky-times",
+  "sha": "7094a621508090d479ccb95ce6a6b8827b3f9d4e",
+  "file": "fonts/Sneaky-Times.otf",
+  "licence": "LICENSE.txt",
+  "author": "Jules Durand"
+ },
+ {
+  "slug": "messapia",
+  "family": "Messapia",
+  "kind": "display",
+  "repo": "collletttivo/messapia",
+  "sha": "c7fbc664055d3f16f5d7431271f738ab5cdc6373",
+  "file": "fonts/Messapia-Regular.otf",
+  "licence": "LICENSE.txt"
+ },
+ {
+  "slug": "mattone",
+  "family": "Mattone",
+  "kind": "display",
+  "repo": "collletttivo/mattone",
+  "sha": "b1dc55dc6a432708ab00329d452d8f6907c6e570",
+  "file": "fonts/Mattone-Regular.ttf",
+  "licence": "LICENSE.txt"
+ },
+ {
+  "slug": "halibut",
+  "family": "Halibut",
+  "kind": "szeryfowy",
+  "repo": "collletttivo/halibut",
+  "sha": "afa8478dd72214dc3ec3b7ccebebe3052f167ef7",
+  "file": "fonts/Halibut-Regular.otf",
+  "licence": "LICENSE.txt"
+ },
+ {
+  "slug": "sinistre",
+  "family": "Sinistre",
+  "kind": "display",
+  "repo": "collletttivo/sinistre",
+  "sha": "fbf85f1130670ff2e1b944a17ec13872996b4305",
+  "file": "fonts/Sinistre-Regular.ttf",
+  "licence": "LICENSE.txt"
+ },
+ {
+  "slug": "ribes",
+  "family": "Ribes",
+  "kind": "display",
+  "repo": "collletttivo/ribes",
+  "sha": "e5f58f6ef719ff69b599a3155c66f4cecaed0a0f",
+  "file": "fonts/Ribes-Regular.otf",
+  "licence": "LICENSE.txt"
+ },
+ {
+  "slug": "formera",
+  "family": "Formera",
+  "kind": "bezszeryfowy",
+  "repo": "noirblancrouge/Formera",
+  "sha": "41d735e87169ac82485b862547cf4cec7024cf7b",
+  "file": "fonts/ttf/Formera-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "panamera",
+  "family": "Panamera",
+  "kind": "bezszeryfowy",
+  "repo": "noirblancrouge/Panamera",
+  "sha": "752984bcf4be6ca592cef3eb409374f9735177dc",
+  "file": "fonts/ttf/Panamera-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "lil-grotesk",
+  "family": "Lil Grotesk",
+  "kind": "bezszeryfowy",
+  "repo": "noirblancrouge/LilGrotesk",
+  "sha": "150b9c8405ee95185c32023c09a430972309cfde",
+  "file": "fonts/ttf/LilGrotesk-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "beon",
+  "family": "Beon",
+  "kind": "display",
+  "repo": "noirblancrouge/Beon",
+  "sha": "e3a4a5681872f3d4f8acf6507685e5e4c06a7930",
+  "file": "fonts/ttf/Beon-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "nemoy",
+  "family": "Nemoy",
+  "kind": "display",
+  "repo": "noirblancrouge/Nemoy",
+  "sha": "a8e4ba828e6e83b26b22273a7c90870205b3eaa1",
+  "file": "fonts/ttf/Nemoy-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "libertine-super",
+  "family": "Libertine Super",
+  "kind": "display",
+  "repo": "noirblancrouge/LibertineSuper",
+  "sha": "e6d97633235e5bdb361fed1e5f3ac01f4712bafd",
+  "file": "fonts/ttf/LibertineSuper-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "cooper",
+  "family": "Cooper*",
+  "kind": "szeryfowy",
+  "repo": "indestructible-type/Cooper",
+  "sha": "062a60572254535634569ab23b993a5745bab4ac",
+  "file": "fonts/ttf/Cooper-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "mfek-sans",
+  "family": "MFEK Sans",
+  "kind": "display",
+  "repo": "indestructible-type/MFEK-Sans",
+  "sha": "20fd55528dd3e37b863f33e6955eb21e73cca0e6",
+  "file": "fonts/ttf/MFEKSans-450-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "reyk",
+  "family": "Reyk",
+  "kind": "display",
+  "repo": "nwah/Reyk",
+  "sha": "a515c412cb86fc5ba0f924ed69aeec65b7b2f5bd",
+  "file": "fonts/ttf/Reyk-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "minipax",
+  "family": "Minipax",
+  "kind": "szeryfowy",
+  "repo": "ronotypo/Minipax",
+  "sha": "5d03c3b8171e760b21e399ae24af64f0d937f4ec",
+  "file": "fonts/ttf/Minipax-Regular.ttf",
+  "licence": "LICENSE.txt"
+ },
+ {
+  "slug": "tt2020",
+  "family": "TT2020",
+  "kind": "display",
+  "repo": "ctrlcctrlv/TT2020",
+  "sha": "0cf038022b1d541381744a8969a58d55110a0a23",
+  "file": "dist/TT2020Base-Regular.ttf",
+  "licence": "LICENSE",
+  "author": "Fredrick R. Brennan"
+ },
+ {
+  "slug": "chomsky",
+  "family": "Chomsky",
+  "kind": "display",
+  "repo": "ctrlcctrlv/chomsky",
+  "sha": "30d941bc825bdb488e36622e86ed913271fe1837",
+  "file": "dist/Chomsky.otf",
+  "licence": "LICENSE.txt",
+  "author": "Fredrick R. Brennan"
+ },
+ {
+  "slug": "klei",
+  "family": "Klei",
+  "kind": "szeryfowy",
+  "repo": "calligraffiti/klei",
+  "sha": "7b03953b115ca662468af414d3731516d92bcc0e",
+  "file": "fonts/web/KleiBook-export/KleiBook.ttf",
+  "licence": "LICENSE.md"
+ },
+ {
+  "slug": "secuela",
+  "family": "Secuela",
+  "kind": "bezszeryfowy",
+  "repo": "defharo/secuela-variable",
+  "sha": "4889dab884f304d4baf012c1edd0f37a6e472175",
+  "file": "FONTS/Variable-TT/Secuela-Regular-v_1_787-TTF-VF.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "haskoy",
+  "family": "Haskoy",
+  "kind": "bezszeryfowy",
+  "repo": "ertekinno/haskoy",
+  "sha": "740b200bd0ba5c81686f698f560e27d5684250e2",
+  "file": "fonts/ttf/Haskoy-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "marjorie",
+  "family": "Marjorie",
+  "kind": "display",
+  "repo": "inkxel/marjorie",
+  "sha": "0cf430a83bfc251adb25a1ce964d9b37ef23628a",
+  "file": "fonts/Marjorie-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "anvers",
+  "family": "Anvers",
+  "kind": "szeryfowy",
+  "repo": "ijvanl/Anvers",
+  "sha": "41c6afdffcf4d370b9ae332232f7633323b3be1f",
+  "file": "fonts/ttf/Anvers-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "st-martin",
+  "family": "St. Martin",
+  "kind": "display",
+  "repo": "CarlJKurtz/st.martin",
+  "sha": "a950f1079e181b9ab09140c9ff4f5600a2e01f50",
+  "file": "dist/StMartin_2025-07-01/ttf/StMartin-Regular.ttf",
+  "licence": "LICENSE.txt",
+  "author": "Carl J. Kurtz"
+ },
+ {
+  "slug": "elastre",
+  "family": "Elastre",
+  "kind": "display",
+  "repo": "hofaschen/elastre",
+  "sha": "54fcd8c3152414d604bf003d711aa06ade579b99",
+  "file": "fonts/variable/Elastre[INKT,wdth].ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "quarry-digger",
+  "family": "Quarry Digger",
+  "kind": "display",
+  "repo": "noponies/quarry-digger",
+  "sha": "1af180fbc37022e821d08c9be96ba06ce55695d7",
+  "file": "fonts/ttf/QuarryDigger-Regular.ttf",
+  "licence": "OFL.txt",
+  "author": "Dale Sattler"
+ }
+]

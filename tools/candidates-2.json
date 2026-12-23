@@ -1,0 +1,470 @@
+[
+ {
+  "slug": "kjv1611",
+  "family": "KJV1611",
+  "kind": "display",
+  "repo": "ctrlcctrlv/kjv1611",
+  "sha": "f957694f8eef31f997ae3ff17880c76292441774",
+  "file": "KJV1611.otf",
+  "licence": "LICENSE.txt",
+  "author": "Fredrick R. Brennan"
+ },
+ {
+  "slug": "elstob",
+  "family": "Elstob",
+  "kind": "szeryfowy",
+  "repo": "psb1558/Joscelyn-font",
+  "sha": "e0a12662f66db248583ca98cd2f3a17c5a634d82",
+  "file": "webfiles/Elstob[GRAD,opsz,wght].woff2",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "pennstander",
+  "family": "Pennstander",
+  "kind": "bezszeryfowy",
+  "repo": "juliusross1/Pennstander",
+  "sha": "994a1cd36229ea402ce509e4c9ababb8139555d5",
+  "file": "fonts/opentype/Pennstander-Regular.otf",
+  "licence": "OFL.txt",
+  "author": "Julius Ross, na bazie fontu Grandstander"
+ },
+ {
+  "slug": "katahdin-round",
+  "family": "Katahdin Round",
+  "kind": "display",
+  "repo": "sursly/katahdin",
+  "sha": "fa935b6ff77bad765f40ddc6db2cda0c15052d43",
+  "file": "fonts/KatahdinRound-Bold.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "didactic",
+  "family": "Didactic",
+  "kind": "szeryfowy",
+  "repo": "sursly/didactic",
+  "sha": "28287375b91f978b47c234831955bb498bd5bfc8",
+  "file": "fonts/static/ttf/Didactic-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "nose-transport-9",
+  "family": "Nose Transport 9",
+  "kind": "display",
+  "repo": "Nose-Design/Nose-Transport",
+  "sha": "35b57ac404308be677ab2e5b2014574f0cd80148",
+  "file": "docs/assets/NoseTransport9-RegularDot.woff2",
+  "licence": "LICENSE.txt"
+ },
+ {
+  "slug": "rally-display",
+  "family": "Rally Display",
+  "kind": "display",
+  "repo": "Bronnel721/Rally-Display",
+  "sha": "06d2762c3a5f7b87b49b0dca0fb9fd59641bfa95",
+  "file": "Exports/TTF/RallyDisplay-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "brickstone",
+  "family": "Brickstone",
+  "kind": "bezszeryfowy",
+  "repo": "Accentype-Foundry/brickstone",
+  "sha": "60816633612527998a5c86e77f14c2ae3b525a96",
+  "file": "fonts/ttf/Brickstone-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "silson-condensed",
+  "family": "Silson Condensed",
+  "kind": "display",
+  "repo": "simoncozens/silson",
+  "sha": "54e7d5bf37325627dc6991e00b0450a5f2847ba4",
+  "file": "output/ttf/hinted/SilsonCondensed-Regular.ttf",
+  "licence": "LICENSE"
+ },
+ {
+  "slug": "korab-blur",
+  "family": "Korab Blur",
+  "kind": "display",
+  "repo": "xvxsamuel/korab-blur",
+  "sha": "13d46292d8d02b7d1e56b097bb8678d648f7cece",
+  "file": "fonts/static/KorabBlur-Regular.ttf",
+  "licence": "OFL.txt",
+  "author": "korab.design, na bazie fontu Aileron"
+ },
+ {
+  "slug": "mahone-sans",
+  "family": "Mahone Sans",
+  "kind": "bezszeryfowy",
+  "repo": "Bronnel721/Mahone-Sans",
+  "sha": "882c5895f01c32be76e19c875b5471d574a082e7",
+  "file": "Fonts/MahoneSansBold.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "organize",
+  "family": "Organize",
+  "kind": "display",
+  "repo": "ertekinno/organize",
+  "sha": "b06ff994ead3745ae62dd8f57cd76c82e3974325",
+  "file": "fonts/ttf/Organize-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "basically-a-sans-serif",
+  "family": "Basically A Sans Serif",
+  "kind": "bezszeryfowy",
+  "repo": "mental-design/basically-a-sans-serif",
+  "sha": "453a496080707cc63e5eb95ffecd0ccdaf5400ad",
+  "file": "fonts/ttf/BasicallyASansSerif-Regular.ttf",
+  "licence": "License.txt"
+ },
+ {
+  "slug": "pitagon-serif",
+  "family": "Pitagon Serif",
+  "kind": "szeryfowy",
+  "repo": "ThePitagon/pitagon-serif",
+  "sha": "8481adb249d15d647ffdda3009d0abdac2aa2bb5",
+  "file": "fontsource/files/pitagon-serif-latin-400-normal.woff2",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "cortado-sans",
+  "family": "Cortado Sans",
+  "kind": "bezszeryfowy",
+  "repo": "halfsail/CortadoSans",
+  "sha": "074a0b507f6b36673b1c7c97788658db73ba0345",
+  "file": "fonts/ttf/CortadoSans-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "funever-sans-display",
+  "family": "Funever Sans Display",
+  "kind": "display",
+  "repo": "AlloyDome/Funever-Sans",
+  "sha": "3373fe575eecf427f1b98fc9b5f221f0fceab167",
+  "file": "font/ttf/FuneverSansDisplay-Regular.ttf",
+  "licence": "OFL.txt",
+  "author": "AlloyDome"
+ },
+ {
+  "slug": "saman-dere",
+  "family": "Saman Dere",
+  "kind": "display",
+  "repo": "tcgumus/saman",
+  "sha": "77eb91355bf3d83bcb1e6aea44b88887155d4bd2",
+  "file": "master_ttf/SamanDere-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "gyrotrope",
+  "family": "Gyrotrope",
+  "kind": "display",
+  "repo": "dmoles/gyrotrope-font",
+  "sha": "1f49b583b901068906c76fa0c362df3c53c9188a",
+  "file": "fonts/otf/Gyrotrope-Regular.otf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "mckitrick",
+  "family": "Mckitrick",
+  "kind": "display",
+  "repo": "ianlawton/McKitrick",
+  "sha": "e12168af1aad1c383b0dc7b760c518d7572daafa",
+  "file": "fonts/ttf/Mckitrick-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "eleko",
+  "family": "Eleko",
+  "kind": "display",
+  "repo": "Zfinix/eleko",
+  "sha": "1d4b0af08b8d20e5d08373d21170ee17cac85a1d",
+  "file": "fonts/variable/Eleko[wght].ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "moryarti-sans",
+  "family": "Moryarti Sans",
+  "kind": "display",
+  "repo": "MORYARTI-inc/moryarti-sans-ltd",
+  "sha": "91db6544b82de978b44113f05c078062e0154857",
+  "file": "fonts/ttf/MoryartiSansLimited-Regular.ttf",
+  "licence": "OFL.txt",
+  "author": "Kent Mori"
+ },
+ {
+  "slug": "alawonn",
+  "family": "Alawonn",
+  "kind": "display",
+  "repo": "alawonn/alawonn-font",
+  "sha": "79e6ca0be83617947d8b334124db987106390c36",
+  "file": "dist/Alawonn-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "shalymenov-block",
+  "family": "Shalymenov Block",
+  "kind": "display",
+  "repo": "alexander-shalymenov/shalymenov-block",
+  "sha": "d37f965652806b095edb5fe7761a4c93d5759fc5",
+  "file": "fonts/ttf/ShalymenovBlock-Regular.ttf",
+  "licence": "OFL.txt",
+  "author": "Alexander Shalymenov"
+ },
+ {
+  "slug": "deiphobus",
+  "family": "Deiphobus",
+  "kind": "display",
+  "repo": "frabru/Deiphobus-font",
+  "sha": "62cd545c3cb67cfd05cfede0911de83925a64ccf",
+  "file": "master_otf/Deiphobus.otf",
+  "licence": "OFL.txt",
+  "author": "Frank Bruder"
+ },
+ {
+  "slug": "saint-park-display",
+  "family": "Saint Park Display",
+  "kind": "display",
+  "repo": "delSaint18/saint-park-display",
+  "sha": "c9325d4037bdf755fd70f8afe9fcd81a6cf3e962",
+  "file": "SaintParkDisplay-Regular.ttf",
+  "licence": "OFL.txt",
+  "author": "Saint Park, na bazie fontu Anton"
+ },
+ {
+  "slug": "morata",
+  "family": "Morata",
+  "kind": "display",
+  "repo": "Arkadia95/morata",
+  "sha": "e701f07a69f694bba420947430277c5236d16ed1",
+  "file": "Morata-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "arede-display",
+  "family": "Arede Display",
+  "kind": "display",
+  "repo": "aredebr/arede-display",
+  "sha": "bfd7f60ac01a41214eade703d328ad044dc804c4",
+  "file": "fonts/ttf/AredeDisplay-Regular.ttf",
+  "licence": "OFL.txt",
+  "author": "Marcel i Marcio Arêde"
+ },
+ {
+  "slug": "ancial",
+  "family": "Ancial",
+  "kind": "display",
+  "repo": "coursweb/ancial-font",
+  "sha": "1c22678d5a2c0c0c544282e48faed92879d2651f",
+  "file": "fonts/Ancial-Regular.ttf",
+  "licence": "LICENSE.txt",
+  "author": "Anne-Dauphine Borione"
+ },
+ {
+  "slug": "nerathis",
+  "family": "Nerathis",
+  "kind": "szeryfowy",
+  "repo": "Paul1969White/nerathis-font",
+  "sha": "f4807e54d25f88e78a83813dd987aafd6cac0fdc",
+  "file": "fonts/ttf/Nerathis-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "vektra",
+  "family": "Vektra",
+  "kind": "bezszeryfowy",
+  "repo": "q78717/font-vektra",
+  "sha": "8e00c1f6f70577caebb103565d016753bf3eeee0",
+  "file": "fonts/ttf/Vektra-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "heldenlied-minuskel",
+  "family": "Heldenlied Minuskel",
+  "kind": "display",
+  "repo": "heldenlied-rpg/heldenlied-minuskel-font",
+  "sha": "be48402a250347f60e759f39abebef2745c23dda",
+  "file": "fonts/ttf/HeldenliedMinuskel-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "l-aviaci",
+  "family": "L'Aviació",
+  "kind": "display",
+  "repo": "preig88/laviacio",
+  "sha": "17d81a96559f998a9ee64bd35a933854a61e1bf2",
+  "file": "fonts/ttf/LaviacioText-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "kalem-kesik",
+  "family": "Kalem Kesik",
+  "kind": "display",
+  "repo": "serkankosemek-maker/kalem",
+  "sha": "d1d3e3d0e7707187f9facd69352d1536c5d7c881",
+  "file": "fonts/ttf/KalemKesik-Regular.ttf",
+  "licence": "OFL.txt",
+  "author": "Serkan Kösemek"
+ },
+ {
+  "slug": "beam-gothic",
+  "family": "Beam Gothic",
+  "kind": "display",
+  "repo": "almartin82/beam-gothic",
+  "sha": "df1eace4bb2127827cbe57daee4c5af74196c37c",
+  "file": "fonts/ttf/BeamGothic-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "kvit",
+  "family": "Kvit",
+  "kind": "bezszeryfowy",
+  "repo": "toriyume/kvit",
+  "sha": "4dc32078c066b8b43c9f38df9ae40bcd6b15249a",
+  "file": "fonts/ttf/Kvit-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "ruh",
+  "family": "RUH",
+  "kind": "szeryfowy",
+  "repo": "smelllikeruh/ruh-font",
+  "sha": "db078fbef19d5f536447f30e9d309517b7eea70f",
+  "file": "fonts/ttf/RUH-Regular.ttf",
+  "licence": "OFL.txt",
+  "author": "smelllikeruh, litery robione z pomocą AI"
+ },
+ {
+  "slug": "stelzer",
+  "family": "Stelzer",
+  "kind": "szeryfowy",
+  "repo": "dmatthan/stelzer",
+  "sha": "2fd10b11775a2a27ad4c68cb7532600dd918957e",
+  "file": "ttf/Stelzer-Regular.ttf",
+  "licence": "OFL.txt",
+  "author": "Daniel Benjamin Miller i inni"
+ },
+ {
+  "slug": "ahmiprint",
+  "family": "AhmiPrint",
+  "kind": "szeryfowy",
+  "repo": "AhmiDarrow/AhmiPrint",
+  "sha": "8c97996c6393a9d0f5a4e0e6b099f7e4ad847cb8",
+  "file": "fonts/AhmiPrint-Regular.ttf",
+  "licence": "LICENSE"
+ },
+ {
+  "slug": "aime-mx",
+  "family": "Aime MX",
+  "kind": "bezszeryfowy",
+  "repo": "AriafarKhosravi/Aime",
+  "sha": "0c7b6f6adfd206ab8148ddc98ff0f11165273220",
+  "file": "Web-TT/AimeMX-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "sagitta",
+  "family": "Sagitta",
+  "kind": "display",
+  "repo": "immineal/sagitta",
+  "sha": "b9929f67c8a83aa0ff25ed551cae29ba98908492",
+  "file": "fonts/ttf/Sagitta-Regular.ttf",
+  "licence": "OFL.txt",
+  "author": "Autorzy projektu Sagitta"
+ },
+ {
+  "slug": "m0-ink",
+  "family": "M0 Ink",
+  "kind": "display",
+  "repo": "Hei33enberg/m0ink-font",
+  "sha": "415ff891a4dbc00ad3293ebf0b307e8b7c2eabb7",
+  "file": "fonts/ttf/M0Ink-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "basteleur",
+  "family": "Basteleur",
+  "kind": "szeryfowy",
+  "repo": "Ragoli/basteleur-css",
+  "sha": "bb26680f20845bfd26b4dd88b72734a6d3dabbce",
+  "file": "fonts/ttf/Basteleur-Moonlight.ttf",
+  "licence": "LICENSE.txt",
+  "author": "Keussel"
+ },
+ {
+  "slug": "ise-grotesk",
+  "family": "Ise Grotesk",
+  "kind": "display",
+  "repo": "katejtownsend/ise-grotesk",
+  "sha": "8ecf777e43209bf17cbc419cb5e9c37ca8188724",
+  "file": "release/ttf/IseGrotesk-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "leon-sans",
+  "family": "Leon Sans",
+  "kind": "bezszeryfowy",
+  "repo": "cmiscm/leonsansfont",
+  "sha": "3e3123e0fcdd3f1562ae63d9f03787efc04e0aad",
+  "file": "fonts/variable/LeonSans[wght].ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "tunel",
+  "family": "Tunel",
+  "kind": "display",
+  "repo": "iuzn/tunel",
+  "sha": "4d66625e5c41a5b44c11128e732c20e38aee6ec3",
+  "file": "fonts/ttf/Tunel-Regular.ttf",
+  "licence": "OFL.txt"
+ },
+ {
+  "slug": "dindot",
+  "family": "DINDOT",
+  "kind": "bezszeryfowy",
+  "repo": "Snowboard-Software/dindot",
+  "sha": "f48290c8382f9b7081a19ee6da159cce4fbcb788",
+  "file": "fonts/ttf/DINDOT-Regular.ttf",
+  "licence": "OFL.txt",
+  "author": "GetDot, na bazie fontu DINish"
+ },
+ {
+  "slug": "hyrene",
+  "family": "Hyrene",
+  "kind": "display",
+  "repo": "daniswastaken/hyrene",
+  "sha": "e0f44d9c6e601325a4ff0ab50c893f9ea4c4d306",
+  "file": "fonts/Hyrene-ExtraBold.ttf",
+  "licence": "LICENSE"
+ },
+ {
+  "slug": "alias-glyphic",
+  "family": "Alias Glyphic",
+  "kind": "bezszeryfowy",
+  "repo": "tomlmbl/alias-glyphic",
+  "sha": "f1496bc6457a2aef471eba6a19b98a0f7f8a2481",
+  "file": "fonts/ttf/AliasGlyphic-Regular.ttf",
+  "licence": "OFL.txt",
+  "author": "tomlmbl, na bazie fontu Faculty Glyphic"
+ },
+ {
+  "slug": "techna-sans",
+  "family": "Techna Sans",
+  "kind": "bezszeryfowy",
+  "repo": "somefreefonts/techna-sans",
+  "sha": "8caf97a0176a85d9880167c1d7192a40a7984161",
+  "file": "TechnaSans-Regular.otf",
+  "licence": "LICENSE.txt"
+ },
+ {
+  "slug": "coddy-round",
+  "family": "Coddy Round",
+  "kind": "display",
+  "repo": "coddytech/coddy-round",
+  "sha": "d429d47be4209dcb7d65072a72c3a841cf0b10a5",
+  "file": "fonts/ttf/CoddyRound-Regular.ttf",
+  "licence": "OFL.txt",
+  "author": "Coddy, na bazie fontu Audiowide"
+ }
+]
